@@ -36,8 +36,8 @@ CHC动作电影,https://h5cdn3.kylintv.tv/live/gdtvhd_iphone.m3u8,重复URL
 哈哈炫动,http://38.75.136.137:98/gslb/dsdqpub/xdkthd.m3u8?auth=testpub,重复URL
 哈哈炫动,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xdkthd,重复URL
 哈哈炫动,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XUANDONG/G_XUANDONG.m3u8,重复URL
-哈哈炫动,http://198.204.228.26/live/xdkthd.m3u8,重复URL
-哈哈炫动,http://107.150.60.122/live/xdkthd.m3u8,重复URL
+哈哈炫动,http://192.151.150.154/live/xdkthd.m3u8,重复URL
+哈哈炫动,http://173.208.212.130:8181/720p/xdkthd.m3u8,重复URL
 江夏新闻综合,http://59.175.226.142:280/gb28181/xwzh.m3u8,重复URL
 荆门新闻综合,http://stream.jmtv.com.cn/xwzh/sd/live.m3u8,重复URL
 广州影视,http://r.jdshipin.com/TcKr2,重复URL
@@ -96,6 +96,7 @@ CHC动作电影,https://h5cdn3.kylintv.tv/live/gdtvhd_iphone.m3u8,重复URL
 厦门卫视,http://38.75.136.137:98/gslb/dsdqpub/xmws.m3u8?auth=testpub,重复URL
 厦门卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws,重复URL
 福州广播电视台新闻综合频道(FZTV-1),http://live.zohi.tv/video/s10001-fztv-1/index.m3u8,重复URL
+福建海峡卫视,http://218.104.239.114:9901/tsfile/live/0150_1.m3u8?key=txiptv&playlive=1&authid=0,重复URL
 福建经济,http://183.250.156.180:9999/newlive/live/hls/25/live.m3u8,重复URL
 龙岩公共频道,http://live.lytv.net.cn/ggpd/sd/live.m3u8,重复URL
 龙岩新闻综合,http://live.lytv.net.cn/zhpwd/hd/live.m3u8,重复URL
@@ -166,6 +167,7 @@ CHC动作电影,https://h5cdn3.kylintv.tv/live/gdtvhd_iphone.m3u8,重复URL
 金川乡村,http://live.jinchuanrmt.com:90/live/jcxc.m3u8,重复URL
 金川新闻综合,http://139.203.180.9:90/live/zhxw.m3u8,重复URL
 金川新闻综合,http://live.jinchuanrmt.com:90/live/zhxw.m3u8,重复URL
+雅安新闻综合,https://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8,重复URL
 天津卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226459/index.m3u8,重复URL
 天津卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225740/index.m3u8,重复URL
 天津卫视,http://198.204.228.26/live/tjwshd.m3u8,重复URL
@@ -213,7 +215,6 @@ Anshun Comprehensive News Channel,https://hplayer1.juyun.tv/camera/154379194.m3u
 ANT1 (1080p) [Geo-blocked],#EXTVLCOPT:http-referrer=http://watch.antennaplus.gr,无效URL（非 http/https/rtsp 开头）
 Antena 1 (Peru) (1080p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Antena 3 CNN (1080p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0,无效URL（非 http/https/rtsp 开头）
-Antena HD,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 ANTV (Indonesia) (720p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Anwar TV2 (720p),#EXTVLCOPT:http-referrer=https://odysee.com/,无效URL（非 http/https/rtsp 开头）
 Apostrophe TV (1080p),#EXTVLCOPT:http-user-agent=curl/8.16.0,无效URL（非 http/https/rtsp 开头）
@@ -240,10 +241,9 @@ AXN Movies (720p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64
 AXN Spin Poland,#EXTVLCOPT:http-referrer=https://ritsatv.ru/,无效URL（非 http/https/rtsp 开头）
 AXN White (Germany),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 AXN White (United States) Bulgaria,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3,无效URL（非 http/https/rtsp 开头）
-AXN White (United States) CzechRepublic,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3,无效URL（非 http/https/rtsp 开头）
+AXN White (United States) Czech Republic,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3,无效URL（非 http/https/rtsp 开头）
 Ballcasterz,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 BBC Earth Hungary,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
-BBC Earth Turkiye,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 BBC First Turkiye,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 BDN Badalona (1080p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160,无效URL（非 http/https/rtsp 开头）
 Beautiful Life TV (720p),https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8,重复URL
@@ -360,15 +360,13 @@ CTS (1080p),rtmp://59.124.75.138:1935/sat/tv111,无效URL（非 http/https/rtsp 
 CTS News [Geo-blocked],http://seb.sason.top/sc/hsxw_fhd.m3u8,重复URL
 Cubavision (720p) [Not 24/7],#EXTVLCOPT:http-referrer=https://teveo.cu/,无效URL（非 http/https/rtsp 开头）
 Cula4 (576p) [Not 24/7],#EXTVLCOPT:http-referrer=https://www.cula4.com,无效URL（非 http/https/rtsp 开头）
+Cutupu TV (720p) [Not 24/7],#EXTVLCOPT:http-referrer=https://gplayer.hiesoft.net/,无效URL（非 http/https/rtsp 开头）
 CVR OM Spiritual (576p),#EXTVLCOPT:http-user-agent=#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 DaAi 1 (720p),https://pulltv1.wanfudaluye.com/live/tv1.m3u8,重复URL
 DaAi 2 (720p),https://pulltv2.wanfudaluye.com/live/tv2.m3u8,重复URL
 Dali TV (720p),http://www.dalitv.com.tw:4568/live/dali/index.m3u8,重复URL
 Dance TV [Geo-blocked],#EXTVLCOPT:http-referrer=https://www.dens.tv/,无效URL（非 http/https/rtsp 开头）
 Davika TV (480p),#EXTVLCOPT:http-referrer=https://davikatv.co/livestreaming/,无效URL（非 http/https/rtsp 开头）
-DAZN 1 Germany,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
-DAZN 1 Portugal,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
-DAZN 2 Germany,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 DD Assam (576p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 DD Girnar (576p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 DD Goa (576p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
@@ -444,6 +442,7 @@ Fakt Marathi (576p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win
 FashionTV (India) (576p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 FEM3,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 FightBox (720p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3,无效URL（非 http/https/rtsp 开头）
+FightBox Poland (576p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Film4,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Film Cafe,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Film+ (Czech Republic),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
@@ -621,7 +620,6 @@ Moziverzum,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) 
 MSJ TV (1080p),#EXTVLCOPT:http-referrer=https://www.iptvservice.site/,无效URL（非 http/https/rtsp 开头）
 MTV (India) (396p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 MTV (India) International (576p),#EXTVLCOPT:http-referrer=https://bhoomtv.org/,无效URL（非 http/https/rtsp 开头）
-MTV Global,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3,无效URL（非 http/https/rtsp 开头）
 Multicable TV Las Vegas (1080p),#EXTVLCOPT:http-referrer=https://multicablemas.com/,无效URL（非 http/https/rtsp 开头）
 Multicable TV Morazan (1080p),#EXTVLCOPT:http-referrer=https://multicablemas.com/,无效URL（非 http/https/rtsp 开头）
 Multicable TV Rio Lindo (1080p),#EXTVLCOPT:http-referrer=https://multicablemas.com/,无效URL（非 http/https/rtsp 开头）
@@ -661,7 +659,6 @@ Nickelodeon (Australia) [Geo-blocked],#EXTVLCOPT:http-user-agent=otg/1.5.1 (Appl
 Nickelodeon (Brazil) (480p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Nickelodeon (Czech Republic),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Nickelodeon (Hungary),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
-Nickelodeon (Italy),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 NickToons 90s [Geo-blocked],#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56,无效URL（非 http/https/rtsp 开头）
 NickToons [Geo-blocked],#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56,无效URL（非 http/https/rtsp 开头）
 Nicktoons (Germany),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
@@ -696,7 +693,6 @@ Penedes Televisio (1080p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.
 PKTV (480p),#EXTVLCOPT:http-referrer=https://pktvkaltim.com/acara/live-content/?noamp=mobile,无效URL（非 http/https/rtsp 开头）
 Pobeda (576p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Popular TV Murcia (1080p) [Not 24/7],#EXTVLCOPT:http-referrer=https://player.streamingconnect.com/,无效URL（非 http/https/rtsp 开头）
-Power TV (Poland),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Prarthana Bhawan TV (576p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Prattel TV (720p),#EXTVLCOPT:http-referrer=https://www.pratteltv.lat,无效URL（非 http/https/rtsp 开头）
 PravdaTUT (720p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0,无效URL（非 http/https/rtsp 开头）
@@ -767,9 +763,8 @@ Samachar Plus 24x7 (576p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.
 Sangaji TV (720p),#EXTVLCOPT:http-referrer=https://sangajitv.co.id/,无效URL（非 http/https/rtsp 开头）
 Sangeet Bhojpuri (576p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 SBN (1080p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
-Sci Fi (Serbia) (720p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
+Sci Fi (720p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Selaparang TV (720p) [Not 24/7],#EXTVLCOPT:http-referrer=selaparangtv.net,无效URL（非 http/https/rtsp 开头）
-Semei (1080p),#EXTVLCOPT:http-referrer=https://qazaqstan.tv/,无效URL（非 http/https/rtsp 开头）
 Seraj TV (1080i),#EXTVLCOPT:http-referrer=https://www.alaqsanet.news/,无效URL（非 http/https/rtsp 开头）
 SET News (1080p) [Geo-blocked],http://seb.sason.top/sc/sllive_fhd.m3u8,重复URL
 Shuozhou News Comprehensive Channel,rtmp://124.167.237.85:9935/live/xwzh2_sb,无效URL（非 http/https/rtsp 开头）
@@ -789,7 +784,7 @@ Sky Sport F1,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64
 Sky Sport Golf,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Sky Sport Mix,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Sky Sport News,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
-Sky Sport Tennis,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
+Sky Sport Tennis (Germany),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Sky Sport Top Event,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Sky Sports F1 (720p),#EXTVLCOPT:http-referrer=https://stmify.com/,无效URL（非 http/https/rtsp 开头）
 Sky Sports News (576p),#EXTVLCOPT:http-referrer=https://stmify.com/,无效URL（非 http/https/rtsp 开头）
@@ -934,14 +929,12 @@ TV Sabadell-Valles (1080p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10
 TV Tokyo,#EXTVLCOPT:http-referrer=https://mov3.co/,无效URL（非 http/https/rtsp 开头）
 TVBS News [Geo-blocked],http://seb.sason.top/sc/tvbsxw_fhd.m3u8,重复URL
 TVBS-Asia (1080p),http://38.64.72.148/hls/modn/list/4005/playlist.m3u8,重复URL
-TVC (Poland),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 TVC Network (720p) [Not 24/7],#EXTVLCOPT:http-referrer=https://player.castr.com/live_d0b3cf70e24111ed8ed2951b4c7d1b75,无效URL（非 http/https/rtsp 开头）
 TVO San Vicente (720p),#EXTVLCOPT:http-referrer=http://www.tvosanvicente.cl/,无效URL（非 http/https/rtsp 开头）
 tvOne [Geo-blocked],#EXTVLCOPT:http-referrer=https://www.dens.tv/,无效URL（非 http/https/rtsp 开头）
 tvOne HD (720p),#EXTVLCOPT:http-referrer=https://www.dens.tv/,无效URL（非 http/https/rtsp 开头）
 TVRI (480p) [Geo-blocked],#EXTVLCOPT:http-referrer=https://www.dens.tv/,无效URL（非 http/https/rtsp 开头）
 TVRUS,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3,无效URL（非 http/https/rtsp 开头）
-TVS (Poland),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Twentyseven HD (1080p) [Geo-blocked],#EXTVLCOPT:http-user-agent=HbbTV/1.6.1,无效URL（非 http/https/rtsp 开头）
 U Channel,#EXTVLCOPT:http-referrer=https://www.u-channel.tv,无效URL（非 http/https/rtsp 开头）
 UBS (1080p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
