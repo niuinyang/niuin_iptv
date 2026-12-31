@@ -1,4 +1,13 @@
 频道名,地址,来源,图标
+ZDFinfo (720p),https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8,网络源,https://i.imgur.com/vtq1IWp.png
+ZDFneo (1080p),https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8,网络源,https://i.imgur.com/1JIIGgL.png
+Zdorovoe TV (576p),http://31.148.48.15/Zdorovoe_TV/index.m3u8,网络源,https://i.imgur.com/jedtE5l.png
+Zece TV,https://zecetv.ilink.ro:8088/hls/live.m3u8,网络源,https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp
+Zed TV,https://zedhls.wns.live/hls/stream.m3u8,网络源,
+Zee 24 Ghanta,https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8,网络源,https://dtil.tmsimg.com/assets/GNLZZGG0022KGXP.png?lock=720x540
+Zee 24 Kalak (720p),https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8,网络源,https://dtil.tmsimg.com/assets/GNLZZGG00230P1R.png?lock=720x540
+Zee 24 Taas (720p),https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8,网络源,https://dtil.tmsimg.com/assets/GNLZZGG00230LKE.png?lock=720x540
+Zee Aflam (1080p) [Geo-blocked],https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME,网络源,https://i.imgur.com/ZxknutA.png
 Zee Alwan (1080p),https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8,网络源,https://i.imgur.com/OLuCox7.png
 Zee Bangla HD (720p),https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8,网络源,https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png
 Zee Bharat (720p),https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8,网络源,https://dtil.tmsimg.com/assets/GNLZZGG00230QBL.png?lock=720x540
@@ -990,12 +999,3 @@ CETV-4,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/2
 安多卫视,https://liveout.xntv.tv/a65jur/90p2i1.m3u8?zqing,网络源,https://www.xn--rgv465a.top/tvlogo/安多卫视.png
 安多卫视,https://stream1.freetv.fun/52d0df257c5c3cec42f2ae19268dbbc261256ff391b27bd83553bea941d0c186.m3u8,网络源,https://www.xn--rgv465a.top/tvlogo/安多卫视.png
 安多卫视,https://liveout.xntv.tv/a65jur/90p2i1.m3u8?zqinghd,网络源,https://www.xn--rgv465a.top/tvlogo/安多卫视.png
-西宁新闻综合,https://liveout.xntv.tv/a65jur/96iln2.m3u8?zqinghd,网络源,https://www.xn--rgv465a.top/tvlogo/西宁新闻综合.png
-西宁生活服务,https://stream1.freetv.fun/xi-zhu-sheng-huo-fu-wu-1.m3u8,网络源,https://www.xn--rgv465a.top/tvlogo/西宁生活服务.png
-西宁生活服务,https://stream1.freetv.fun/xi-zhu-sheng-huo-fu-wu-2.m3u8,网络源,https://www.xn--rgv465a.top/tvlogo/西宁生活服务.png
-西宁生活服务,https://stream1.freetv.fun/xi-zhu-sheng-huo-fu-wu-3.m3u8,网络源,https://www.xn--rgv465a.top/tvlogo/西宁生活服务.png
-西宁生活服务,https://t.freetv.fun/live/xi-zhu-sheng-huo-fu-wu-1.flv,网络源,https://www.xn--rgv465a.top/tvlogo/西宁生活服务.png
-青海都市,http://[2409:8087:1e01:20::3]/PLTV/11/224/3221225749/index.m3u8,网络源,https://www.xn--rgv465a.top/tvlogo/青海都市.png
-青海都市,http://[2409:8087:1e01:20::3]:80/PLTV/11/224/3221225749/index.m3u8,网络源,https://www.xn--rgv465a.top/tvlogo/青海都市.png
-黑龙江文体,http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226239/index.m3u8,网络源,https://www.xn--rgv465a.top/tvlogo/黑龙江文体.png
-黑龙江文体,http://[2409:8087:1a01:df::4025]:80/TVOD/88888888/224/3221225965/main.m3u8,网络源,https://www.xn--rgv465a.top/tvlogo/黑龙江文体.png
