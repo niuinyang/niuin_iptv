@@ -8,7 +8,6 @@
 101tv Malaga (720p) [Geo-blocked],#EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/,无效URL（非 http/https/rtsp 开头）
 101tv Sevilla (720p) [Geo-blocked],#EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/,无效URL（非 http/https/rtsp 开头）
 A24 (720p),#EXTVLCOPT:http-referrer=https://vmf.edge-apps.net/,无效URL（非 http/https/rtsp 开头）
-ABC (1080p),#EXTVLCOPT:http-referrer=https://tvnow.st,无效URL（非 http/https/rtsp 开头）
 ABP Sanjha (576p),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
 Acento TV,#EXTVLCOPT:http-referrer=https://acentotv01.streamprolive.com/i/cp/hls/player.html,无效URL（非 http/https/rtsp 开头）
 Advocate Broadcasting Network,srt://102.89.119.176:4001,无效URL（非 http/https/rtsp 开头）
@@ -474,7 +473,6 @@ Rotana Drama (1080p) [Geo-blocked],#EXTVLCOPT:http-referrer=https://rotana.net/,
 Rotana FM KSA (720p),rtmp://live.restream.io/pull/play_320121_94512612fd0e084bd284,无效URL（非 http/https/rtsp 开头）
 Rotana Khalijia (1080p) [Geo-blocked],#EXTVLCOPT:http-referrer=https://rotana.net/,无效URL（非 http/https/rtsp 开头）
 RT en Espanol (1080p),#EXTVLCOPT:http-referrer=https://odysee.com/,无效URL（非 http/https/rtsp 开头）
-RTE News (576p) [Geo-blocked],#EXTVLCOPT:http-referrer=live.rte.ie,无效URL（非 http/https/rtsp 开头）
 RTEjr [Not 24/7],#EXTVLCOPT:http-referrer=https://www.rte.ie/,无效URL（非 http/https/rtsp 开头）
 RTG int.,#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3,无效URL（非 http/https/rtsp 开头）
 RTL (Hungary),#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36,无效URL（非 http/https/rtsp 开头）
@@ -1131,8 +1129,6 @@ VOA美国之音,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlis
 动漫秀场,http://dassby.qqff.top:99/live/动漫秀场/index.m3u8,重复URL
 动漫秀场,http://39.77.160.41:4002/rtp/239.253.254.115:8000,重复URL
 动漫秀场,http://60.2.190.206:4000/udp/239.253.93.225:6403,重复URL
-动漫秀场,http://180.154.73.187:58888/rtp/233.18.204.46:5140,重复URL
-动漫秀场,http://27.223.9.202:4001/rtp/239.253.254.115:8000,重复URL
 哈哈炫动,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225657/index.m3u8,重复URL
 哈哈炫动,http://38.75.136.137:98/gslb/dsdqpub/xdkthd.m3u8?auth=testpub,重复URL
 哈哈炫动,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xdkthd,重复URL
@@ -1400,6 +1396,8 @@ Videoland Movie,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie,重复URL
 Videoland Sports,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport,重复URL
 台视 (720p),http://162.19.247.76:22222/live/taishi/index.m3u8,重复URL
 唯心電視 (480p),https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8,重复URL
+MTV,http://213.145.82.64/s?u=aHR0cHM6Ly90Z2JvdC1zdWIuc2hhcmV3aXRoeW91LmRwZG5zLm9yZy9saXZlL1N0bjc1bVRkTDVkY2pMTjZsRVEwXzVUVDFfbThrdmtmV09OYmxYZ3ppaXhrcVlJVlMzdmRTOV82eGF4TDJxOVVQQ2UtS3p2TXFjMXVYazlxY1VZUWpYUFc5bjZ4S0I3NHZIY0RoYzNKXzZMb3cyN2lVdmgxVmgzR19wcEFlbkVvakdBa3dhbWJKSnM0Z2E2T1VUVDZMN1BIQ1pnU1lReVhhbGdPbTdySmVHM1h3M2o4SHItMUwycHpyMnUwcEZtamEzRUxTT0xnTFRFMzR2T1kwT2Y0VE9DQ0dfVG5heWd5VEd0d2dYSkFOM3cwSnpzRkJad2cxM1hRRGFHdGVXbUk0VE9uREIzdlV3LXRta2lGd09wQ3lpU1BqbWN0WXd2NW9zeUp2Q1lpN1FLZUpRLm0zdTg_dT01NTQ5MzQ5OTYw,重复URL
+Taiwan Plus TV (1080p),https://fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWU4OWZvLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjI4MjI1MTQwNzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MjgyMjUxNDA3MDAxIl0sImp0aSI6IjYzODUyMzU4NjkxMTIifQ.4c-V1Ks3nBx9nRljtn5-jCNP_nLuWBbk-pw9BFWZfMQ/playlist-hls.m3u8,重复URL
 中国气象,http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8,重复URL
 宿州新闻综合,http://live.ahsz.tv/video/s10001-szzh/index.m3u8,重复URL
 宿州公共频道,http://live.ahsz.tv/video/s10001-ggpd/index.m3u8,重复URL
